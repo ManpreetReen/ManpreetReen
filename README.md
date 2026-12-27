@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @ManpreetReen
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning flutter
+- IT graduate with computer teaching experience
+- 👀 I’m interested in entry-level privacy and compliance roles
+- 🌱 I’m currently learning data privacy, DPDP and GDPR
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
